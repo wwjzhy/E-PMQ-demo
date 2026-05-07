@@ -1,0 +1,8 @@
+# Toy demo (demo/toy_epmq_linear.py) — CPU only:
+torch
+
+# Full E-PMQ CLIP run (alpha_calib_eval.py):
+torch
+transformers
+datasets
+tqdm
